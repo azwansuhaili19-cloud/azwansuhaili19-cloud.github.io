@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Azwan Suhaili | Video Editor & Creative Content Creator</title>
+<meta name="description" content="Portfolio of Azwan Suhaili, video editor and creative content creator based in Sabah, Malaysia.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--black:#000;--char:#161616;--char2:#242424;--line:#333;--off:#ece9e2;--mute:#9b9992;
+--display:"Anton","Impact","Arial Narrow",sans-serif;--body:"Instrument Sans","Helvetica Neue",Arial,sans-serif;--pad:clamp(1.25rem,5vw,4.5rem)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:4.5rem}
+body{background:var(--black);color:var(--off);font:400 1.0625rem/1.6 var(--body);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--off);outline-offset:3px}
+h1,h2{font-family:var(--display);font-weight:400;text-transform:uppercase;line-height:.95;letter-spacing:.01em}
+h2{font-size:clamp(2.4rem,6vw,4.6rem)}
+section{padding:clamp(4rem,10vw,8rem) var(--pad);border-top:1px solid var(--line)}
+.wrap{max-width:1400px;margin:0 auto}
+
+/* header */
+header{position:sticky;top:0;z-index:20;background:rgba(0,0,0,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:1.5rem;padding:.9rem var(--pad)}
+.logo{font-family:var(--display);text-transform:uppercase;text-decoration:none;font-size:1.25rem;letter-spacing:.04em;white-space:nowrap}
+nav{display:flex;gap:1.5rem;overflow-x:auto;scrollbar-width:none}
+nav::-webkit-scrollbar{display:none}
+nav a{text-decoration:none;color:var(--mute);font-size:.95rem;white-space:nowrap;transition:color .2s}
+nav a:hover{color:var(--off)}
+@media(max-width:700px){header{flex-direction:column;align-items:flex-start;gap:.5rem}}
+
+/* hero */
+#home{border-top:0;padding-top:clamp(2.5rem,6vw,5rem);padding-bottom:clamp(3rem,7vw,6rem)}
+.role{color:var(--mute);margin-bottom:1rem}
+h1{font-size:clamp(3.6rem,15vw,13rem);line-height:.88}
+h1 span{display:block;overflow:hidden}
+h1 span i{display:block;font-style:normal;animation:rise 1s cubic-bezier(.2,.8,.2,1) both}
+h1 span:nth-child(2) i{animation-delay:.12s}
+@keyframes rise{from{transform:translateY(105%)}to{transform:none}}
+.intro{display:flex;justify-content:space-between;gap:2rem;flex-wrap:wrap;margin:2rem 0 2.5rem;align-items:end}
+.intro p{max-width:34rem;font-size:1.2rem}
+.btn{display:inline-block;background:var(--off);color:var(--black);padding:.85rem 1.5rem;text-decoration:none;font-weight:600;border:1px solid var(--off);cursor:pointer;font:600 1rem var(--body);transition:background .2s,color .2s}
+.btn:hover{background:transparent;color:var(--off)}
+.btn.ghost{background:transparent;color:var(--off);border-color:var(--line)}
+.btn.ghost:hover{border-color:var(--off)}
+
+/* video frames */
+.frame{position:relative;background:var(--char);overflow:hidden}
+.frame video{width:100%;height:100%;display:block;object-fit:contain;background:#000}
+.ph{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.6rem;text-align:center;padding:1rem;color:var(--mute);font-size:.9rem;background:repeating-linear-gradient(135deg,var(--char) 0 14px,#1b1b1b 14px 28px)}
+.ph svg{width:3rem;height:3rem;fill:var(--off);opacity:.85}
+.ph code{background:#000;color:var(--off);padding:.15rem .5rem;font-size:.82rem}
+.feature{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(2rem,5vw,5rem);align-items:center}
+@media(max-width:850px){.feature{grid-template-columns:1fr}}
+.stat .k{color:var(--mute);margin-bottom:.5rem}
+.stat b{display:block;font-family:var(--display);font-weight:400;font-size:clamp(7rem,24vw,18rem);line-height:.82;letter-spacing:-.01em}
+.stat .views{font-family:var(--display);text-transform:uppercase;font-size:clamp(1.6rem,4vw,2.8rem);margin:.4rem 0 1.5rem}
+.stat .by{color:var(--mute);margin-bottom:1.75rem}
+.vframe{aspect-ratio:325/740;width:100%;max-width:360px;margin-inline:auto;border:1px solid var(--line);background:var(--char);overflow:hidden}
+.vframe iframe{width:100%;height:100%;border:0;display:block}
+
+/* about */
+.split{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:3rem}
+@media(max-width:800px){.split{grid-template-columns:1fr;gap:1.5rem}}
+.split p{max-width:44rem;font-size:1.2rem;margin-bottom:1.25rem}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;padding:0;margin-top:2rem}
+.tags li{border:1px solid var(--line);padding:.35rem .9rem;font-size:.95rem;color:var(--mute)}
+
+/* works */
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2rem;margin-top:3rem}
+@media(max-width:900px){.grid{grid-template-columns:1fr;max-width:380px;margin-inline:auto}}
+.card .vframe{transition:border-color .25s}
+.card:hover .vframe{border-color:var(--off)}
+.card h3{font-size:1.1rem;font-weight:600;margin-top:.9rem}
+.card p{color:var(--mute);font-size:.95rem}
+.badge{display:inline-block;background:var(--off);color:var(--black);font-weight:600;font-size:.85rem;padding:.1rem .6rem;margin-bottom:.6rem}
+.acts{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:.9rem}
+.acts .btn{padding:.55rem 1rem;font-size:.92rem}
+
+/* software */
+.soft{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.25rem;margin-top:3rem}
+.tile{background:var(--char);border:1px solid var(--line);padding:2rem;display:flex;align-items:center;gap:1.25rem}
+.tile img,.tile svg{width:4.2rem;height:4.2rem;object-fit:contain;flex:none;border-radius:12px}
+.tile b{font-size:1.2rem;font-weight:600}
+
+/* skills */
+.skills{list-style:none;padding:0;margin-top:3rem;border-top:1px solid var(--line)}
+.skills li{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:2rem;padding:1.4rem 0;border-bottom:1px solid var(--line)}
+.skills b{font-family:var(--display);font-weight:400;font-size:clamp(1.4rem,3vw,2.1rem);text-transform:uppercase}
+.skills span{color:var(--mute);align-self:center}
+@media(max-width:700px){.skills li{grid-template-columns:1fr;gap:.3rem}}
+
+/* contact */
+.mail{display:inline-block;font-family:var(--display);text-transform:uppercase;font-size:clamp(1.6rem,5.5vw,4.2rem);line-height:1.05;text-decoration:none;margin:2rem 0 1.5rem;word-break:break-all}
+a.mail:hover{text-decoration:underline;text-underline-offset:.15em}
+.mail.empty{color:var(--mute)}
+.links{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1rem}
+.links a,.links span{border:1px solid var(--line);padding:.6rem 1.1rem;text-decoration:none;transition:border-color .2s}
+.links a:hover{border-color:var(--off)}
+.links span{color:var(--mute);border-style:dashed}
+.note{color:var(--mute);font-size:.92rem;margin-top:1rem}
+footer{padding:2rem var(--pad);border-top:1px solid var(--line);color:var(--mute);font-size:.9rem}
+
+\1:reduce){html{scroll-behavior:auto}h1 span i{animation:none}*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<header>
+  <a class="logo" href="#home">Azwan Suhaili</a>
+  <nav aria-label="Main">
+    <a href="#works">Works</a><a href="#about">About</a><a href="#software">Software</a><a href="#skills">Skills</a><a href="#resume">Résumé</a><a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+<section id="home">
+  <div class="wrap">
+    <p class="role">Video Editor &amp; Creative Content Creator, Sabah, Malaysia</p>
+    <h1 aria-label="Azwan Suhaili"><span><i>Azwan</i></span><span><i>Suhaili</i></span></h1>
+    <div class="intro">
+      <p>I turn ideas into engaging videos through creative editing, visual effects, music and storytelling. Looking for a video marketing team to grow with.</p>
+      <a class="btn" href="#works">See selected works</a>
+    </div>
+    <div class="feature">
+      <div class="stat">
+        <p class="k">Featured project on TikTok</p>
+        <b>35K</b>
+        <p class="views">35,000 views</p>
+        <p class="by">Edited by Azwan Suhaili</p>
+        <a class="btn" id="featLink" href="#" target="_blank" rel="noopener">Watch on TikTok</a>
+      </div>
+      <div class="vframe" id="featured"></div>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap split">
+    <h2>About</h2>
+    <div>
+      <p>I’m Azwan Suhaili, a passionate video editor and creative content creator with an interest in digital marketing, visual storytelling and social media content.</p>
+      <p>I enjoy transforming ideas into engaging videos through creative editing, visual effects, music and storytelling. I’m eager to develop my skills further and contribute creative ideas to a professional marketing team.</p>
+      <ul class="tags" aria-label="Areas of interest">
+        <li>Video editing</li><li>Short-form content</li><li>Social media marketing</li><li>Creative storytelling</li><li>Cinematic editing</li><li>Promotional videos</li><li>Content creation</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="works">
+  <div class="wrap">
+    <h2>Selected works</h2>
+    <div class="grid" id="grid"></div>
+  </div>
+</section>
+
+<section id="software">
+  <div class="wrap">
+    <h2>Editing software</h2>
+    <div class="soft" id="soft"></div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <h2>Creative skills</h2>
+    <ul class="skills">
+      <li><b>Video editing</b><span>Cutting footage into clear, well-paced videos.</span></li>
+      <li><b>Short-form content</b><span>Vertical videos made for social media feeds.</span></li>
+      <li><b>Cinematic editing</b><span>Atmosphere, pacing and mood through the edit.</span></li>
+      <li><b>Creative storytelling</b><span>Shaping ideas into a story a viewer wants to follow.</span></li>
+      <li><b>Visual effects</b><span>Effects and transitions that support the story.</span></li>
+      <li><b>Music and sound</b><span>Choosing and timing music to drive the edit.</span></li>
+      <li><b>Promotional videos</b><span>Videos that present a product, brand or idea.</span></li>
+      <li><b>Content creation</b><span>From idea to finished post for social media.</span></li>
+    </ul>
+  </div>
+</section>
+
+<section id="resume">
+  <div class="wrap split">
+    <h2>Résumé</h2>
+    <div>
+      <p>Download my résumé for the full picture of my background.</p>
+      <a class="btn" id="cv" href="resume/Azwan-Suhaili-Resume.pdf" download>Download résumé (PDF)</a>
+      <p class="note">Placeholder: save your PDF as <code>resume/Azwan-Suhaili-Resume.pdf</code>.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <h2>Contact</h2>
+    <div id="contactBody"></div>
+  </div>
+</section>
+</main>
+
+<footer>© <span id="yr"></span> Azwan Suhaili. Sabah, Malaysia.</footer>
+
+<script>
+/* ============ EDIT THIS BLOCK ============ */
+const CONFIG = {
+  // TikTok videos. id = the number at the end of the video's TikTok address; url = your share link.
+  works: [
+    { id: "7502454982327733511", url: "https://vt.tiktok.com/ZSs33U4MS/", title: "Featured project", note: "35,000 views on TikTok", featured: true },
+    { id: "7702859449601445127", url: "https://vt.tiktok.com/ZSs33Hx9q/", title: "Video project 02", note: "TikTok" },
+    { id: "7707998537266564372", url: "https://vt.tiktok.com/ZSs33ukbN/", title: "Video project 03", note: "TikTok" }
+  ],
+
+  // Logos are simplified drawings. To use the official files, set logo to an image path, e.g. "logos/capcut.svg".
+  software: [
+    { name: "CapCut", logo: "", svg: '<svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="12" fill="#000"/><rect x=".75" y=".75" width="62.5" height="62.5" rx="11.5" fill="none" stroke="#ece9e2" stroke-opacity=".5" stroke-width="1.5"/><path d="M14 22 32 12l18 10-18 10z" fill="#fff"/><path d="M14 30v12l18 10V40z" fill="#fff" opacity=".85"/><path d="M50 30v12L32 52V40z" fill="#fff" opacity=".6"/></svg>' },
+    { name: "Adobe Premiere Pro", logo: "", svg: '<svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="12" fill="#00005B"/><rect x="2" y="2" width="60" height="60" rx="10" fill="none" stroke="#9999FF" stroke-width="2"/><text x="32" y="42" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="26" fill="#9999FF">Pr</text></svg>' },
+    { name: "Wondershare Filmora", logo: "", svg: '<svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="12" fill="#0E1B24"/><path d="M20 14h26v9H30v8h13v9H30v12h-10z" fill="#2DE1B5"/></svg>' }
+  ],
+
+  // Leave a value empty to show a placeholder.
+  contact: {
+    email: "",
+    phone: "",
+    socials: [
+      { name: "Instagram", url: "" },
+      { name: "TikTok", url: "" },
+      { name: "YouTube", url: "" },
+      { name: "LinkedIn", url: "" }
+    ]
+  }
+};
+/* ========================================= */
+
+const $ = (s, r = document) => r.querySelector(s);
+const el = (tag, cls, html) => { const e = document.createElement(tag); if (cls) e.className = cls; if (html != null) e.innerHTML = html; return e; };
+const PLAY = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg>';
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const placeholder = (hint, v) => `<div class="ph${v ? " v" : ""}">${PLAY}<span>Video placeholder</span><code>${esc(hint || "videos/your-video.mp4")}</code></div>`;
+
+/* TikTok embeds */
+const embed = (w, lazy) => {
+  const f = el("iframe");
+  f.src = "https://www.tiktok.com/embed/v2/" + w.id;
+  f.title = w.title + " on TikTok";
+  f.allow = "fullscreen; autoplay; encrypted-media; picture-in-picture";
+  f.allowFullscreen = true; f.referrerPolicy = "strict-origin-when-cross-origin";
+  if (lazy) f.loading = "lazy";
+  return f;
+};
+const feat = CONFIG.works.find(w => w.featured) || CONFIG.works[0];
+$("#featured").append(embed(feat, false));
+$("#featLink").href = feat.url;
+
+$("#grid").append(...CONFIG.works.map(w => {
+  const c = el("article", "card");
+  const fr = el("div", "vframe"); fr.append(embed(w, true));
+  c.append(fr);
+  if (w.featured) c.append(el("h3", "", '<span class="badge">Featured</span><br>' + esc(w.title)));
+  else c.append(el("h3", "", esc(w.title)));
+  c.append(el("p", "", esc(w.note)), el("p", "", "Edited by Azwan Suhaili"));
+  const acts = el("div", "acts");
+  const a = el("a", "btn", "Watch on TikTok"); a.href = w.url; a.target = "_blank"; a.rel = "noopener";
+  const b = el("button", "btn ghost", "Full screen"); b.type = "button";
+  b.onclick = () => {
+    const f = $("iframe", fr);
+    if (f.requestFullscreen) f.requestFullscreen().catch(() => window.open(w.url, "_blank", "noopener"));
+    else window.open(w.url, "_blank", "noopener");
+  };
+  acts.append(a, b); c.append(acts);
+  return c;
+}));
+
+/* Software */
+$("#soft").append(...CONFIG.software.map(s => {
+  const t = el("div", "tile");
+  t.innerHTML = (s.logo ? `<img src="${esc(s.logo)}" alt="">` : s.svg) + `<b>${esc(s.name)}</b>`;
+  return t;
+}));
+
+/* Contact */
+(function () {
+  const c = CONFIG.contact, body = $("#contactBody");
+  body.innerHTML = c.email
+    ? `<a class="mail" href="mailto:${esc(c.email)}">${esc(c.email)}</a>`
+    : `<span class="mail empty">your.email@example.com</span>`;
+  const p = el("p", "", c.phone
+    ? `<a href="tel:${esc(c.phone.replace(/[^+\d]/g, ""))}">${esc(c.phone)}</a>`
+    : `<span style="color:var(--mute)">+60 00-000 0000</span>`);
+  body.append(p);
+  const links = el("div", "links");
+  c.socials.forEach(s => links.append(s.url
+    ? Object.assign(el("a", "", esc(s.name)), { href: s.url, target: "_blank", rel: "noopener" })
+    : el("span", "", esc(s.name) + " (add link)")));
+  body.append(links);
+  if (!c.email || !c.phone) body.append(el("p", "note", "Placeholder details. Fill in the CONFIG block in index.html."));
+})();
+
+$("#yr").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
